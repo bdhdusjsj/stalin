@@ -24,7 +24,7 @@ function AnimatedCounter({ value, text }: { value: number, text: React.ReactNode
 
 export function About() {
   return (
-    <section id="about" className="py-32 relative overflow-hidden dot-grid">
+    <section id="about" className="py-32 relative overflow-hidden dot-grid section-glow-left">
       {/* Background decoration */}
       <div className="absolute right-0 top-0 w-1/3 h-full bg-gradient-to-l from-primary/5 to-transparent pointer-events-none" />
       
@@ -72,7 +72,7 @@ export function About() {
 
                 {/* Overlay stats */}
                 <div className="absolute bottom-6 left-6 right-6 z-30 flex justify-between">
-                  <AnimatedCounter value={5} text="Years Exp" />
+                  <AnimatedCounter value={5} text="Years Active" />
                   <AnimatedCounter value={100} text="Delivery" />
                 </div>
               </div>

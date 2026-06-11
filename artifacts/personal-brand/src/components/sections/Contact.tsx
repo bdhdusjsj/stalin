@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
-import { Mail, Github, Linkedin, MessageCircle, Send } from "lucide-react";
+import { Mail, Github, Linkedin, Send } from "lucide-react";
+import { SiWhatsapp } from "react-icons/si";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -54,7 +55,7 @@ export function Contact() {
 
               <a href="https://wa.me/919173140760" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 group w-fit">
                 <div className="w-12 h-12 rounded-full glass border border-white/10 flex items-center justify-center group-hover:bg-primary/20 group-hover:border-primary/50 transition-all">
-                  <MessageCircle className="text-white group-hover:text-primary transition-colors" size={20} />
+                  <SiWhatsapp size={20} />
                 </div>
                 <div>
                   <div className="text-sm text-muted-foreground">WhatsApp</div>

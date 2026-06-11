@@ -4,6 +4,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/components/sections/Hero";
 import { Trust } from "@/components/sections/Trust";
+import { MarqueeTicker } from "@/components/sections/MarqueeTicker";
 import { Services } from "@/components/sections/Services";
 import { Projects } from "@/components/sections/Projects";
 import { TechEcosystem } from "@/components/sections/TechEcosystem";
@@ -22,7 +23,7 @@ export default function Home() {
   useEffect(() => {
     const timer = setTimeout(() => {
       setLoading(false);
-    }, 2000);
+    }, 1000);
     return () => clearTimeout(timer);
   }, []);
 
@@ -40,6 +41,7 @@ export default function Home() {
           
           <main className="flex-1">
             <Hero />
+            <MarqueeTicker />
             <Trust />
             <Services />
             <Projects />
