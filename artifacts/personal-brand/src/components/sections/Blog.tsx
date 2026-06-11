@@ -28,7 +28,7 @@ const posts = [
 
 export function Blog() {
   return (
-    <section className="py-32 relative">
+    <section id="blog" className="py-32 relative">
       <div className="container mx-auto px-6 md:px-12">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
           <div className="max-w-2xl">
