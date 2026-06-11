@@ -1,0 +1,358 @@
+Build a world-class personal brand and freelancer website for Stalin Solanki.
+
+IMPORTANT:
+This is NOT a student portfolio.
+This is NOT a generic developer portfolio.
+This website must position Stalin Solanki as a premium AI-powered Software Engineer, Technology Consultant, and Digital Product Builder capable of handling international clients and high-value projects.
+
+GOAL:
+Create a website that converts visitors into paying clients.
+
+TARGET CLIENTS:
+
+* Startups
+* Small and Medium Businesses
+* Founders
+* Agencies
+* Professionals
+* Law Firms needing technology solutions
+* Companies seeking AI implementation
+* Businesses needing custom software
+
+BRAND POSITIONING:
+
+Name:
+Stalin Solanki
+
+Professional Title:
+AI-Powered Software Engineer & Technology Consultant
+
+Personal Brand Statement:
+I help businesses transform ideas into intelligent digital products through modern software development, AI integration, automation, and scalable web solutions.
+
+DESIGN REQUIREMENTS:
+
+Design Quality:
+
+* Comparable to premium SaaS websites
+* Modern and futuristic
+* Professional and trustworthy
+* International standard
+* Not flashy or childish
+
+Visual Style:
+
+* Dark theme
+* Premium gradients
+* Glassmorphism
+* Smooth animations
+* High-end typography
+* Modern layouts
+* Large spacing
+* Professional visual hierarchy
+
+Inspiration:
+
+* Stripe
+* Linear
+* Vercel
+* Notion
+* Framer
+* OpenAI
+
+TECH STACK:
+
+Frontend:
+
+* Next.js
+* TypeScript
+* Tailwind CSS
+
+Animations:
+
+* Framer Motion
+* GSAP
+
+UI:
+
+* Shadcn UI
+
+SEO:
+
+* Full SEO optimization
+* Metadata
+* Structured data
+* Sitemap
+* Robots.txt
+
+Performance:
+
+* Lighthouse score above 95
+* Fast loading
+* Responsive
+* Mobile-first
+
+WEBSITE STRUCTURE:
+
+1. HERO SECTION
+
+Full-screen section.
+
+Professional photo placement.
+
+Animated headline:
+
+"Building Intelligent Digital Products With AI, Modern Software & Automation"
+
+Subheadline:
+
+"I help businesses, startups and professionals build scalable websites, AI-powered systems and custom software solutions that drive growth."
+
+Buttons:
+
+* Book Consultation
+* View Work
+
+Background:
+Subtle animated gradient and floating elements.
+
+2. TRUST SECTION
+
+Display credibility.
+
+Show:
+
+* BCA Graduate
+* LL.B Student
+* Revenue Law Internship Experience
+* Software Development Experience
+* AI Development Experience
+
+Use professional cards.
+
+3. SERVICES SECTION
+
+Premium animated service cards.
+
+Services:
+
+AI Solutions
+Description:
+Custom AI chatbots, AI agents, intelligent automation and AI integrations.
+
+Software Development
+Description:
+Custom web applications and scalable software systems.
+
+Website Development
+Description:
+Modern, responsive and conversion-focused websites.
+
+SaaS Development
+Description:
+Subscription-based platforms and software products.
+
+Business Automation
+Description:
+Workflow optimization and process automation.
+
+Technology Consulting
+Description:
+Helping businesses choose the right technology and digital strategy.
+
+4. FEATURED PROJECTS
+
+Create modern project cards.
+
+Projects:
+
+Women Safety Platform
+Features:
+Emergency alerts, guardian notifications, location sharing.
+
+E-Commerce Platform
+Features:
+Authentication, payment integration, order management.
+
+Social Media Platform
+Features:
+Posts, chat system, user interaction.
+
+Rental Marketplace
+Features:
+Listings, bookings, user dashboards.
+
+Include:
+
+* Project overview
+* Technologies used
+* Key outcomes
+* Live demo button
+* GitHub button
+
+5. TECHNOLOGY SECTION
+
+Do NOT display technologies as boring badges.
+
+Create an interactive technology ecosystem.
+
+Categories:
+
+Frontend:
+React
+Next.js
+TypeScript
+Tailwind CSS
+
+Backend:
+Node.js
+Laravel
+PHP
+Python
+
+AI:
+OpenAI APIs
+Claude APIs
+AI Agents
+Prompt Engineering
+RAG Systems
+
+Database:
+PostgreSQL
+MySQL
+MongoDB
+Supabase
+Firebase
+
+Tools:
+GitHub
+Docker
+Figma
+Vercel
+
+6. PROCESS SECTION
+
+Show workflow:
+
+Discovery
+↓
+Planning
+↓
+Design
+↓
+Development
+↓
+Testing
+↓
+Deployment
+↓
+Support
+
+Use animations.
+
+7. ABOUT SECTION
+
+Professional biography.
+
+Focus on:
+
+* Problem solving
+* Technology
+* Innovation
+* Building products
+* Combining technical and analytical thinking
+
+Do NOT sound like a student.
+
+Sound like a professional consultant.
+
+8. TESTIMONIAL SECTION
+
+Modern testimonial cards.
+
+Prepare placeholder data for future testimonials.
+
+9. BLOG SECTION
+
+Modern blog layout.
+
+Prepare SEO-ready structure.
+
+Categories:
+
+* AI
+* Web Development
+* Software Engineering
+* Technology Trends
+* Automation
+
+10. CONTACT SECTION
+
+Professional conversion-focused section.
+
+Include:
+
+* Contact form
+* Email
+* LinkedIn
+* GitHub
+* WhatsApp
+
+Strong CTA:
+
+"Let's Build Something Exceptional Together"
+
+11. FOOTER
+
+Professional footer.
+
+Include:
+
+* Quick Links
+* Services
+* Social Links
+* Copyright
+
+ADVANCED FEATURES:
+
+* Smooth scrolling
+* Scroll-triggered animations
+* Mouse interaction effects
+* Dynamic counters
+* Animated backgrounds
+* Loading screen
+* Theme transitions
+* Interactive project showcase
+* Professional micro-interactions
+
+COPYWRITING STYLE:
+
+* Professional
+* Confident
+* Premium
+* Client-focused
+* Results-focused
+* No generic developer clichés
+* No "I love coding" statements
+* No beginner language
+
+FINAL OUTPUT REQUIREMENTS:
+
+Generate a complete production-ready website.
+
+Create:
+
+* All pages
+* All components
+* All animations
+* Full responsive design
+* Professional content
+* SEO setup
+* Folder structure
+* Clean architecture
+
+Every section should feel premium, modern, and capable of attracting high-value international clients.
+
+The website should make visitors think:
+
+"This person can build modern software, AI systems, and digital products for my business."

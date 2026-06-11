@@ -1,0 +1,61 @@
+import { Github, Linkedin, Mail, Twitter } from "lucide-react";
+
+export function Footer() {
+  return (
+    <footer className="border-t border-white/5 bg-background py-12 relative overflow-hidden">
+      <div className="container mx-auto px-6 md:px-12 relative z-10">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+          <div className="col-span-1 md:col-span-2">
+            <a href="#hero" className="text-2xl font-bold tracking-tighter text-white mb-4 block">
+              STALIN<span className="text-primary">.</span>
+            </a>
+            <p className="text-muted-foreground mb-6 max-w-sm">
+              Building Intelligent Digital Products With AI, Modern Software & Automation.
+            </p>
+            <div className="flex items-center gap-4">
+              <a href="#" className="p-2 rounded-full glass-card text-muted-foreground hover:text-white hover:border-primary/50 transition-all">
+                <Github size={20} />
+              </a>
+              <a href="#" className="p-2 rounded-full glass-card text-muted-foreground hover:text-white hover:border-primary/50 transition-all">
+                <Linkedin size={20} />
+              </a>
+              <a href="#" className="p-2 rounded-full glass-card text-muted-foreground hover:text-white hover:border-primary/50 transition-all">
+                <Twitter size={20} />
+              </a>
+            </div>
+          </div>
+          
+          <div>
+            <h4 className="text-white font-semibold mb-4">Quick Links</h4>
+            <ul className="space-y-2">
+              <li><a href="#services" className="text-muted-foreground hover:text-primary transition-colors text-sm">Services</a></li>
+              <li><a href="#projects" className="text-muted-foreground hover:text-primary transition-colors text-sm">Work</a></li>
+              <li><a href="#about" className="text-muted-foreground hover:text-primary transition-colors text-sm">About</a></li>
+              <li><a href="#contact" className="text-muted-foreground hover:text-primary transition-colors text-sm">Contact</a></li>
+            </ul>
+          </div>
+          
+          <div>
+            <h4 className="text-white font-semibold mb-4">Services</h4>
+            <ul className="space-y-2">
+              <li className="text-muted-foreground text-sm">AI Solutions</li>
+              <li className="text-muted-foreground text-sm">Software Development</li>
+              <li className="text-muted-foreground text-sm">SaaS Development</li>
+              <li className="text-muted-foreground text-sm">Technology Consulting</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div className="border-t border-white/5 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+          <p className="text-muted-foreground text-sm">
+            © {new Date().getFullYear()} Stalin Solanki. All rights reserved.
+          </p>
+          <div className="flex gap-4 text-sm text-muted-foreground">
+            <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
+            <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}
