@@ -13,14 +13,14 @@ export function Footer() {
               Building Intelligent Digital Products With AI, Modern Software & Automation.
             </p>
             <div className="flex items-center gap-4">
-              <a href="#" className="p-2 rounded-full glass-card text-muted-foreground hover:text-white hover:border-primary/50 transition-all">
+              <a href="https://github.com/stalinsolanki" target="_blank" rel="noopener noreferrer" className="p-2 rounded-full glass-card text-muted-foreground hover:text-white hover:border-primary/50 transition-all">
                 <Github size={20} />
               </a>
-              <a href="#" className="p-2 rounded-full glass-card text-muted-foreground hover:text-white hover:border-primary/50 transition-all">
+              <a href="https://www.linkedin.com/in/stalin-solanki-8214a228a" target="_blank" rel="noopener noreferrer" className="p-2 rounded-full glass-card text-muted-foreground hover:text-white hover:border-primary/50 transition-all">
                 <Linkedin size={20} />
               </a>
-              <a href="#" className="p-2 rounded-full glass-card text-muted-foreground hover:text-white hover:border-primary/50 transition-all">
-                <Twitter size={20} />
+              <a href="mailto:stalinsolanki31@gmail.com" className="p-2 rounded-full glass-card text-muted-foreground hover:text-white hover:border-primary/50 transition-all">
+                <Mail size={20} />
               </a>
             </div>
           </div>

@@ -27,17 +27,17 @@ export function Contact() {
             </p>
 
             <div className="space-y-6">
-              <a href="mailto:stalin@example.com" className="flex items-center gap-4 group w-fit">
+              <a href="mailto:stalinsolanki31@gmail.com" className="flex items-center gap-4 group w-fit">
                 <div className="w-12 h-12 rounded-full glass border border-white/10 flex items-center justify-center group-hover:bg-primary/20 group-hover:border-primary/50 transition-all">
                   <Mail className="text-white group-hover:text-primary transition-colors" size={20} />
                 </div>
                 <div>
                   <div className="text-sm text-muted-foreground">Email</div>
-                  <div className="text-white font-medium group-hover:text-primary transition-colors">stalin@example.com</div>
+                  <div className="text-white font-medium group-hover:text-primary transition-colors">stalinsolanki31@gmail.com</div>
                 </div>
               </a>
 
-              <a href="#" className="flex items-center gap-4 group w-fit">
+              <a href="https://www.linkedin.com/in/stalin-solanki-8214a228a" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 group w-fit">
                 <div className="w-12 h-12 rounded-full glass border border-white/10 flex items-center justify-center group-hover:bg-primary/20 group-hover:border-primary/50 transition-all">
                   <Linkedin className="text-white group-hover:text-primary transition-colors" size={20} />
                 </div>
@@ -47,13 +47,13 @@ export function Contact() {
                 </div>
               </a>
 
-              <a href="#" className="flex items-center gap-4 group w-fit">
+              <a href="https://wa.me/919173140760" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 group w-fit">
                 <div className="w-12 h-12 rounded-full glass border border-white/10 flex items-center justify-center group-hover:bg-primary/20 group-hover:border-primary/50 transition-all">
                   <MessageCircle className="text-white group-hover:text-primary transition-colors" size={20} />
                 </div>
                 <div>
                   <div className="text-sm text-muted-foreground">WhatsApp</div>
-                  <div className="text-white font-medium group-hover:text-primary transition-colors">Start a Chat</div>
+                  <div className="text-white font-medium group-hover:text-primary transition-colors">+91 91731 40760</div>
                 </div>
               </a>
             </div>
