@@ -64,6 +64,11 @@ export function TechEcosystem() {
 
       <div className="container mx-auto px-6 md:px-12 relative z-10">
         <div className="text-center mb-20 max-w-3xl mx-auto">
+          <div className="inline-flex items-center gap-2 mb-4">
+            <div className="w-6 h-px bg-primary" />
+            <span className="text-xs font-semibold tracking-[0.2em] text-primary uppercase">Technical Expertise</span>
+            <div className="w-6 h-px bg-primary" />
+          </div>
           <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-white mb-6">
             Technology Ecosystem
           </h2>

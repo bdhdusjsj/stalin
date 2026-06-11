@@ -32,6 +32,11 @@ export function Blog() {
       <div className="container mx-auto px-6 md:px-12">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
           <div className="max-w-2xl">
+            <div className="inline-flex items-center gap-2 mb-4">
+              <div className="w-6 h-px bg-primary" />
+              <span className="text-xs font-semibold tracking-[0.2em] text-primary uppercase">Latest Thinking</span>
+              <div className="w-6 h-px bg-primary" />
+            </div>
             <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-white mb-6">
               Engineering Insights
             </h2>

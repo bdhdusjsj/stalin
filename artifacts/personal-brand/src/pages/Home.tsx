@@ -12,6 +12,7 @@ import { About } from "@/components/sections/About";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { Blog } from "@/components/sections/Blog";
 import { Contact } from "@/components/sections/Contact";
+import { CTABand } from "@/components/sections/CTABand";
 import { LoadingScreen } from "@/components/ui/LoadingScreen";
 import { CursorGlow } from "@/components/ui/CursorGlow";
 
@@ -46,6 +47,7 @@ export default function Home() {
             <Process />
             <About />
             <Testimonials />
+            <CTABand />
             <Blog />
             <Contact />
           </main>

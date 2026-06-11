@@ -6,7 +6,7 @@ import { Textarea } from "@/components/ui/textarea";
 
 export function Contact() {
   return (
-    <section id="contact" className="py-32 relative bg-background border-t border-white/5 overflow-hidden">
+    <section id="contact" className="py-32 relative bg-background border-t border-white/5 overflow-hidden dot-grid">
       {/* Background glow */}
       <div className="absolute bottom-0 right-0 w-[600px] h-[600px] bg-primary/10 rounded-full blur-[120px] pointer-events-none" />
 
@@ -18,6 +18,11 @@ export function Contact() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
+            <div className="inline-flex items-center gap-2 mb-4">
+              <div className="w-6 h-px bg-primary" />
+              <span className="text-xs font-semibold tracking-[0.2em] text-primary uppercase">Get In Touch</span>
+              <div className="w-6 h-px bg-primary" />
+            </div>
             <h2 className="text-4xl md:text-6xl font-bold tracking-tight text-white mb-6">
               Let's Build Something <br/>
               <span className="text-gradient">Exceptional.</span>

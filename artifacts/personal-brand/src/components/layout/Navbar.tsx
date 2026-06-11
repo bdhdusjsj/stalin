@@ -9,16 +9,36 @@ const navLinks = [
   { name: "Work", href: "#projects" },
   { name: "Process", href: "#process" },
   { name: "About", href: "#about" },
+  { name: "Blog", href: "#blog" },
+  { name: "Contact", href: "#contact" },
 ];
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [activeSection, setActiveSection] = useState("");
   const { scrollY } = useScroll();
 
   useMotionValueEvent(scrollY, "change", (latest) => {
     setIsScrolled(latest > 50);
   });
+
+  useEffect(() => {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          setActiveSection(`#${entry.target.id}`);
+        }
+      });
+    }, { rootMargin: "-50% 0px -50% 0px" });
+
+    navLinks.forEach(link => {
+      const el = document.querySelector(link.href);
+      if (el) observer.observe(el);
+    });
+
+    return () => observer.disconnect();
+  }, []);
 
   return (
     <motion.header
@@ -30,21 +50,31 @@ export function Navbar() {
       transition={{ duration: 0.5 }}
     >
       <div className="container mx-auto px-6 md:px-12 flex items-center justify-between">
-        <a href="#hero" className="text-xl font-bold tracking-tighter text-white z-50">
-          STALIN<span className="text-primary">.</span>
+        <a href="#hero" className="text-xl font-bold tracking-tighter z-50">
+          <span className="bg-clip-text text-transparent bg-gradient-to-r from-white to-white/70">STALIN</span>
+          <span className="text-primary">.</span>
         </a>
 
         {/* Desktop Nav */}
         <nav className="hidden md:flex items-center gap-8">
-          {navLinks.map((link) => (
-            <a
-              key={link.name}
-              href={link.href}
-              className="text-sm font-medium text-muted-foreground hover:text-white transition-colors tracking-wide"
-            >
-              {link.name}
-            </a>
-          ))}
+          {navLinks.map((link) => {
+            const isActive = activeSection === link.href;
+            return (
+              <a
+                key={link.name}
+                href={link.href}
+                className={`relative text-sm font-medium transition-colors tracking-wide ${isActive ? "text-white" : "text-muted-foreground hover:text-white"}`}
+              >
+                {link.name}
+                {isActive && (
+                  <motion.div
+                    layoutId="nav-indicator"
+                    className="absolute -bottom-1.5 left-1/2 -translate-x-1/2 w-1 h-1 rounded-full bg-primary"
+                  />
+                )}
+              </a>
+            );
+          })}
           <Button
             asChild
             className="bg-white text-black hover:bg-primary hover:text-white transition-all duration-300 rounded-full px-6 font-semibold"
@@ -75,7 +105,7 @@ export function Navbar() {
               key={link.name}
               href={link.href}
               onClick={() => setMobileMenuOpen(false)}
-              className="text-2xl font-bold text-white hover:text-primary transition-colors tracking-wide"
+              className={`text-2xl font-bold transition-colors tracking-wide ${activeSection === link.href ? "text-primary" : "text-white hover:text-primary"}`}
             >
               {link.name}
             </a>

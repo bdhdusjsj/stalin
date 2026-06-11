@@ -13,8 +13,11 @@ export function Trust() {
     <section className="py-20 border-t border-white/5 relative bg-background/50">
       <div className="container mx-auto px-6 md:px-12">
         <div className="flex flex-col items-center mb-12">
-          <h2 className="text-sm font-semibold tracking-[0.2em] text-muted-foreground uppercase mb-2">Credentials & Foundation</h2>
-          <div className="w-12 h-1 bg-primary rounded-full"></div>
+          <div className="inline-flex items-center gap-2 mb-4">
+            <div className="w-6 h-px bg-primary" />
+            <span className="text-xs font-semibold tracking-[0.2em] text-primary uppercase">Credentials & Foundation</span>
+            <div className="w-6 h-px bg-primary" />
+          </div>
         </div>
         
         <div className="flex flex-wrap justify-center gap-4 md:gap-8">

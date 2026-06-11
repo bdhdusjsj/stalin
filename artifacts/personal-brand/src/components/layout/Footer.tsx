@@ -38,10 +38,10 @@ export function Footer() {
           <div>
             <h4 className="text-white font-semibold mb-4">Services</h4>
             <ul className="space-y-2">
-              <li className="text-muted-foreground text-sm">AI Solutions</li>
-              <li className="text-muted-foreground text-sm">Software Development</li>
-              <li className="text-muted-foreground text-sm">SaaS Development</li>
-              <li className="text-muted-foreground text-sm">Technology Consulting</li>
+              <li><a href="#services" className="text-muted-foreground hover:text-primary transition-colors text-sm">AI Solutions</a></li>
+              <li><a href="#services" className="text-muted-foreground hover:text-primary transition-colors text-sm">Software Development</a></li>
+              <li><a href="#services" className="text-muted-foreground hover:text-primary transition-colors text-sm">SaaS Development</a></li>
+              <li><a href="#services" className="text-muted-foreground hover:text-primary transition-colors text-sm">Technology Consulting</a></li>
             </ul>
           </div>
         </div>

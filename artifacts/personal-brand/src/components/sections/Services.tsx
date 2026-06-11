@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Brain, Code2, Globe, Database, Cpu, Search } from "lucide-react";
+import { Brain, Code2, Globe, Database, Cpu, Search, ArrowRight } from "lucide-react";
 
 const services = [
   {
@@ -64,6 +64,11 @@ export function Services() {
     <section id="services" className="py-32 relative">
       <div className="container mx-auto px-6 md:px-12">
         <div className="mb-16 md:mb-24 max-w-2xl">
+          <div className="inline-flex items-center gap-2 mb-4">
+            <div className="w-6 h-px bg-primary" />
+            <span className="text-xs font-semibold tracking-[0.2em] text-primary uppercase">What I Do</span>
+            <div className="w-6 h-px bg-primary" />
+          </div>
           <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-white mb-6">
             Expertise & Capabilities
           </h2>
@@ -83,13 +88,13 @@ export function Services() {
             <motion.div 
               key={service.id}
               variants={itemVariants}
-              className="group relative p-8 rounded-2xl glass-card overflow-hidden hover:bg-white/[0.04]"
+              className="group relative p-8 rounded-2xl glass-card overflow-hidden hover:bg-white/[0.04] after:absolute after:bottom-0 after:left-0 after:right-0 after:h-px after:bg-gradient-to-r after:from-transparent after:via-primary/60 after:to-transparent after:scale-x-0 group-hover:after:scale-x-100 after:transition-transform after:duration-500"
             >
               <div className="absolute top-0 right-0 p-8 text-6xl font-black text-white/5 group-hover:text-primary/10 transition-colors duration-500 pointer-events-none">
                 {service.id}
               </div>
               
-              <div className="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-primary/20 group-hover:border-primary/30 transition-all duration-300">
+              <div className="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-primary/20 group-hover:border-primary/30 group-hover:shadow-[0_0_20px_rgba(139,92,246,0.4)] transition-all duration-300">
                 <service.icon className="text-white group-hover:text-primary transition-colors" size={24} />
               </div>
               
@@ -98,12 +103,17 @@ export function Services() {
                 {service.description}
               </p>
               
-              <div className="flex flex-wrap gap-2 mt-auto">
-                {service.tags.map(tag => (
-                  <span key={tag} className="text-xs font-medium px-3 py-1 rounded-full bg-white/5 text-white/70 border border-white/5">
-                    {tag}
-                  </span>
-                ))}
+              <div className="flex flex-col gap-4 mt-auto">
+                <div className="flex flex-wrap gap-2">
+                  {service.tags.map(tag => (
+                    <span key={tag} className="text-xs font-medium px-3 py-1 rounded-full bg-white/5 text-white/70 border border-white/5">
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+                <div className="text-primary font-medium text-sm flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                  Learn More <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
+                </div>
               </div>
             </motion.div>
           ))}

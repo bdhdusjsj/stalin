@@ -27,6 +27,11 @@ export function Testimonials() {
     <section className="py-32 relative bg-background/50 border-t border-white/5">
       <div className="container mx-auto px-6 md:px-12">
         <div className="flex flex-col items-center text-center mb-20 max-w-3xl mx-auto">
+          <div className="inline-flex items-center gap-2 mb-4">
+            <div className="w-6 h-px bg-primary" />
+            <span className="text-xs font-semibold tracking-[0.2em] text-primary uppercase">Client Feedback</span>
+            <div className="w-6 h-px bg-primary" />
+          </div>
           <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-white mb-6">
             Client Success
           </h2>
