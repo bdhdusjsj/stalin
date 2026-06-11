@@ -1,9 +1,8 @@
 import { motion } from "framer-motion";
-import { Shield, BookOpen, Code, Cpu } from "lucide-react";
+import { BookOpen, Code, Cpu } from "lucide-react";
 
 const credentials = [
   { title: "BCA Graduate", icon: BookOpen, desc: "Strong computer science foundation." },
-  { title: "Law Student", icon: Shield, desc: "Unique analytical and legal perspective." },
   { title: "Software Development", icon: Code, desc: "Years of building scalable systems." },
   { title: "AI Development", icon: Cpu, desc: "Specialized in LLMs & AI agents." },
 ];

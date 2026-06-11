@@ -1,4 +1,5 @@
-import { Github, Linkedin, Mail, Twitter } from "lucide-react";
+import { Github, Linkedin, Mail } from "lucide-react";
+import { SiInstagram } from "react-icons/si";
 
 export function Footer() {
   return (
@@ -12,19 +13,44 @@ export function Footer() {
             <p className="text-muted-foreground mb-6 max-w-sm">
               Building Intelligent Digital Products With AI, Modern Software & Automation.
             </p>
-            <div className="flex items-center gap-4">
-              <a href="https://github.com/stalinsolanki" target="_blank" rel="noopener noreferrer" className="p-2 rounded-full glass-card text-muted-foreground hover:text-white hover:border-primary/50 transition-all">
+            <div className="flex items-center gap-3">
+              <a
+                href="https://github.com/stalinsolanki"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-2 rounded-full glass-card text-muted-foreground hover:text-white hover:border-primary/50 transition-all"
+                aria-label="GitHub"
+              >
                 <Github size={20} />
               </a>
-              <a href="https://www.linkedin.com/in/stalin-solanki-8214a228a" target="_blank" rel="noopener noreferrer" className="p-2 rounded-full glass-card text-muted-foreground hover:text-white hover:border-primary/50 transition-all">
+              <a
+                href="https://www.linkedin.com/in/stalin-solanki-8214a228a"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-2 rounded-full glass-card text-muted-foreground hover:text-white hover:border-primary/50 transition-all"
+                aria-label="LinkedIn"
+              >
                 <Linkedin size={20} />
               </a>
-              <a href="mailto:stalinsolanki31@gmail.com" className="p-2 rounded-full glass-card text-muted-foreground hover:text-white hover:border-primary/50 transition-all">
+              <a
+                href="https://www.instagram.com/stalinsolanki"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-2 rounded-full glass-card text-muted-foreground hover:text-white hover:border-primary/50 transition-all"
+                aria-label="Instagram"
+              >
+                <SiInstagram size={18} />
+              </a>
+              <a
+                href="mailto:stalinsolanki31@gmail.com"
+                className="p-2 rounded-full glass-card text-muted-foreground hover:text-white hover:border-primary/50 transition-all"
+                aria-label="Email"
+              >
                 <Mail size={20} />
               </a>
             </div>
           </div>
-          
+
           <div>
             <h4 className="text-white font-semibold mb-4">Quick Links</h4>
             <ul className="space-y-2">
@@ -34,7 +60,7 @@ export function Footer() {
               <li><a href="#contact" className="text-muted-foreground hover:text-primary transition-colors text-sm">Contact</a></li>
             </ul>
           </div>
-          
+
           <div>
             <h4 className="text-white font-semibold mb-4">Services</h4>
             <ul className="space-y-2">
@@ -45,7 +71,7 @@ export function Footer() {
             </ul>
           </div>
         </div>
-        
+
         <div className="border-t border-white/5 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-muted-foreground text-sm">
             © {new Date().getFullYear()} Stalin Solanki. All rights reserved.
