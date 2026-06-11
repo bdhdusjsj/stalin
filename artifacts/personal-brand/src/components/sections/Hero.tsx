@@ -28,9 +28,9 @@ export function Hero() {
     <section id="hero" className="relative min-h-screen flex items-center pt-20 overflow-hidden">
       {/* Background Effects */}
       <div className="absolute inset-0 z-0">
-        <div className="absolute top-1/4 left-1/4 w-[500px] h-[500px] bg-primary/20 rounded-full blur-[120px] opacity-60 mix-blend-screen" />
-        <div className="absolute bottom-1/4 right-1/4 w-[600px] h-[600px] bg-cyan-500/10 rounded-full blur-[150px] opacity-40 mix-blend-screen" />
-        <div className="absolute inset-0 noise-overlay" />
+        <div className="absolute top-1/4 left-1/4 w-[500px] h-[500px] bg-primary/20 rounded-full blur-[120px] opacity-50 mix-blend-screen" />
+        <div className="absolute bottom-1/4 right-1/4 w-[600px] h-[600px] bg-cyan-500/10 rounded-full blur-[150px] opacity-50 mix-blend-screen" />
+        <div className="absolute inset-0 noise-overlay mix-blend-overlay" />
       </div>
 
       <div className="container mx-auto px-6 md:px-12 relative z-10">
@@ -45,13 +45,13 @@ export function Hero() {
               initial={{ opacity: 0 }} 
               animate={{ opacity: 1 }} 
               transition={{ delay: 0.5 }}
-              className="inline-flex items-center gap-2 px-3 py-1 rounded-full glass border border-white/10 mb-6"
+              className="inline-flex items-center gap-2 px-3 py-1 rounded-full glass border-white/10 mb-6"
             >
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+              <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
               <span className="text-xs font-medium tracking-wider text-muted-foreground uppercase">Available for new projects</span>
             </motion.div>
             
-            <h1 className="text-5xl md:text-7xl lg:text-8xl font-extrabold tracking-tight text-white opacity-100 leading-[1.1] mb-6 [text-shadow:0_0_80px_rgba(139,92,246,0.15)]">
+            <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight text-white leading-[1.1] mb-6">
               Building Intelligent <br />
               <span className="text-gradient">Digital Products</span> <br />
               With AI & Software.
@@ -83,30 +83,23 @@ export function Hero() {
             <div className="relative w-full aspect-square max-w-md mx-auto">
               {/* Abstract decorative elements simulating a professional portrait placeholder */}
               <div className="absolute inset-0 rounded-2xl glass-card overflow-hidden border-white/10 p-2 transform rotate-3 hover:rotate-0 transition-transform duration-500">
-                <div className="w-full h-full bg-gradient-to-br from-background via-background to-primary/10 rounded-xl flex flex-col overflow-hidden">
-                  {/* Terminal header */}
-                  <div className="flex items-center gap-2 px-4 py-3 border-b border-white/10 bg-white/[0.02]">
-                    <div className="w-3 h-3 rounded-full bg-red-500/70" />
-                    <div className="w-3 h-3 rounded-full bg-yellow-500/70" />
-                    <div className="w-3 h-3 rounded-full bg-emerald-500/70" />
-                    <span className="ml-2 text-xs text-white/30 font-mono">ai_agent.py</span>
-                  </div>
-                  {/* Mock code lines */}
-                  <div className="flex-1 p-5 font-mono text-xs space-y-2 overflow-hidden">
-                    <div className="text-white/20"><span className="text-violet-400/80">import</span> <span className="text-cyan-400/60">openai</span></div>
-                    <div className="text-white/20"><span className="text-violet-400/80">from</span> <span className="text-cyan-400/60">langchain</span> <span className="text-violet-400/80">import</span> <span className="text-white/40">AgentExecutor</span></div>
-                    <div className="h-2" />
-                    <div className="text-white/20"><span className="text-emerald-400/60">def</span> <span className="text-yellow-400/60">build_agent</span><span className="text-white/30">(config):</span></div>
-                    <div className="pl-4 text-white/20"><span className="text-cyan-400/50">llm</span> <span className="text-white/30">= openai.ChatGPT(</span></div>
-                    <div className="pl-8 text-white/20"><span className="text-orange-400/60">model</span><span className="text-white/30">="gpt-4o",</span></div>
-                    <div className="pl-8 text-white/20"><span className="text-orange-400/60">temperature</span><span className="text-white/30">=0.1</span></div>
-                    <div className="pl-4 text-white/20"><span className="text-white/30">)</span></div>
-                    <div className="pl-4 text-white/20"><span className="text-violet-400/80">return</span> <span className="text-cyan-400/50">AgentExecutor</span><span className="text-white/30">(llm=llm)</span></div>
-                    <div className="h-2" />
-                    <div className="flex items-center gap-1 text-emerald-400/60">
-                      <span className="w-2 h-4 bg-emerald-400/60 animate-pulse inline-block" />
-                    </div>
-                  </div>
+                <div className="w-full h-full bg-gradient-to-br from-primary/20 to-cyan-500/10 rounded-xl flex items-center justify-center relative overflow-hidden">
+                  <div className="absolute inset-0 bg-background/40 backdrop-blur-sm" />
+                  <motion.div 
+                    animate={{ 
+                      y: [0, -10, 0],
+                    }}
+                    transition={{ 
+                      duration: 4, 
+                      repeat: Infinity,
+                      ease: "easeInOut" 
+                    }}
+                    className="relative z-10 w-48 h-48 rounded-full bg-gradient-to-tr from-primary to-cyan-400 blur-2xl opacity-40"
+                  />
+                  {/* Silhouette outline */}
+                  <svg className="absolute bottom-0 w-3/4 h-3/4 text-white/5 drop-shadow-2xl" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+                  </svg>
                 </div>
               </div>
               

@@ -57,27 +57,50 @@ export function Process() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
-          {steps.map((step, idx) => (
-            <motion.div
-              key={idx}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-80px" }}
-              transition={{ duration: 0.5, delay: idx * 0.07 }}
-              className="group relative glass-card p-8 rounded-2xl border border-white/10 hover:border-primary/30 transition-all duration-300 overflow-hidden hover:bg-white/[0.02]"
-            >
-              {/* Big number watermark */}
-              <div className="absolute top-4 right-6 text-7xl font-black text-white/[0.04] group-hover:text-primary/10 transition-colors duration-500 leading-none select-none">
-                {String(idx + 1).padStart(2, '0')}
-              </div>
-              <div className="w-12 h-12 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors duration-300">
-                <step.icon size={22} className="text-primary" />
-              </div>
-              <h3 className="text-xl font-bold text-white mb-3">{step.title}</h3>
-              <p className="text-muted-foreground leading-relaxed text-sm">{step.description}</p>
-            </motion.div>
-          ))}
+        <div className="relative max-w-4xl mx-auto">
+          {/* Vertical connecting line */}
+          <div className="absolute left-8 top-0 bottom-0 w-0.5 bg-gradient-to-b from-primary/50 via-primary/20 to-transparent md:left-1/2 md:-ml-px hidden sm:block" />
+
+          <div className="space-y-12">
+            {steps.map((step, idx) => (
+              <motion.div 
+                key={idx}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-100px" }}
+                transition={{ duration: 0.6 }}
+                className={`relative flex flex-col sm:flex-row items-start sm:items-center gap-8 ${
+                  idx % 2 === 0 ? "md:flex-row-reverse" : ""
+                }`}
+              >
+                {/* Center Node */}
+                <div className="absolute left-8 md:left-1/2 w-16 h-16 -translate-x-1/2 rounded-full glass-card border border-primary/30 flex items-center justify-center z-10 hidden sm:flex">
+                  <div className="w-12 h-12 rounded-full bg-background flex items-center justify-center border border-white/10 relative">
+                    <step.icon size={20} className="text-primary" />
+                    {/* Outer glow ring */}
+                    <div className="absolute inset-0 rounded-full border border-primary/50 animate-[ping_3s_cubic-bezier(0,0,0.2,1)_infinite]" />
+                  </div>
+                </div>
+
+                {/* Content Box */}
+                <div className={`w-full sm:w-[calc(100%-5rem)] md:w-1/2 flex ${idx % 2 === 0 ? "md:justify-start pl-0 sm:pl-16 md:pl-16" : "md:justify-end pr-0 sm:pr-0 md:pr-16"}`}>
+                  <div className="glass-card p-8 rounded-2xl border border-white/10 hover:border-primary/30 transition-all duration-300 w-full hover:bg-white/[0.03]">
+                    <div className="flex items-center gap-4 mb-4 sm:hidden">
+                      <div className="w-10 h-10 rounded-full glass border border-primary/30 flex items-center justify-center">
+                        <step.icon size={16} className="text-primary" />
+                      </div>
+                      <span className="text-primary font-bold text-lg">0{idx + 1}</span>
+                    </div>
+                    <div className="hidden sm:block mb-2 text-primary font-bold tracking-widest text-sm">STEP 0{idx + 1}</div>
+                    <h3 className="text-2xl font-bold text-white mb-3">{step.title}</h3>
+                    <p className="text-muted-foreground leading-relaxed">
+                      {step.description}
+                    </p>
+                  </div>
+                </div>
+              </motion.div>
+            ))}
+          </div>
         </div>
       </div>
     </section>

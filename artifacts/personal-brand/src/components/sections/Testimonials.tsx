@@ -1,24 +1,24 @@
 import { motion } from "framer-motion";
-import { Quote, Star } from "lucide-react";
+import { Quote } from "lucide-react";
 
 const testimonials = [
   {
     quote: "Stalin's ability to grasp complex business requirements and translate them into a flawless technical architecture is unmatched. He delivered our platform ahead of schedule.",
-    author: "Arjun M.",
-    role: "CEO",
-    company: "TechVentures"
+    author: "Placeholder Name",
+    role: "CEO, Tech Startup",
+    company: "Placeholder Inc."
   },
   {
     quote: "Working with Stalin transformed our operational efficiency. The custom AI integration he built for our workflows saves our team dozens of hours every single week.",
-    author: "Priya S.",
+    author: "Placeholder Name",
     role: "Operations Director",
-    company: "ScaleOps"
+    company: "Enterprise Corp"
   },
   {
     quote: "A true engineering partner. Stalin doesn't just take orders; he pushes back, suggests better alternatives, and ultimately delivers a significantly superior end product.",
-    author: "David L.",
+    author: "Placeholder Name",
     role: "Founder",
-    company: "Launchpad AI"
+    company: "SaaS Platform"
   }
 ];
 
@@ -53,11 +53,6 @@ export function Testimonials() {
               <Quote className="text-primary/20 w-12 h-12 absolute top-6 right-6" />
               
               <div className="mb-8 relative z-10 flex-1">
-                <div className="flex gap-1 mb-6">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-4 h-4 fill-primary text-primary" />
-                  ))}
-                </div>
                 <p className="text-muted-foreground text-lg leading-relaxed italic">
                   "{t.quote}"
                 </p>

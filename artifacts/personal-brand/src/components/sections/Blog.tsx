@@ -7,25 +7,22 @@ const posts = [
     title: "Architecting Scalable LLM Applications: A Production Guide",
     excerpt: "Learn how to move beyond basic API calls and build resilient AI systems that handle rate limits, context windows, and hallucination mitigation in production environments.",
     category: "AI Engineering",
-    date: "Mar 18, 2025",
-    readTime: "8 min read",
-    color: "from-violet-500/30 to-purple-500/10"
+    date: "Oct 24, 2023",
+    readTime: "8 min read"
   },
   {
     title: "Why Modern Startups Are Choosing Supabase Over Firebase",
     excerpt: "An in-depth technical analysis comparing the architecture, pricing, and developer experience of PostgreSQL-backed Supabase versus traditional NoSQL Firebase.",
     category: "Architecture",
-    date: "Feb 04, 2025",
-    readTime: "6 min read",
-    color: "from-blue-500/30 to-cyan-500/10"
+    date: "Sep 12, 2023",
+    readTime: "6 min read"
   },
   {
     title: "The Silent Cost of Technical Debt in Early-Stage SaaS",
     excerpt: "How rushing MVP development creates structural problems that stifle growth, and practical strategies to balance speed-to-market with code quality.",
     category: "Software Engineering",
-    date: "Jan 20, 2025",
-    readTime: "5 min read",
-    color: "from-emerald-500/30 to-teal-500/10"
+    date: "Aug 05, 2023",
+    readTime: "5 min read"
   }
 ];
 
@@ -63,7 +60,7 @@ export function Blog() {
               className="group cursor-pointer flex flex-col"
             >
               <div className="h-48 w-full rounded-2xl bg-white/5 border border-white/10 mb-6 overflow-hidden relative">
-                <div className={`absolute inset-0 bg-gradient-to-tr ${post.color} transition-colors duration-500`} />
+                <div className="absolute inset-0 bg-gradient-to-tr from-primary/10 to-transparent group-hover:from-primary/20 transition-colors duration-500" />
                 <div className="absolute inset-0 flex items-center justify-center opacity-30 group-hover:opacity-50 transition-opacity">
                   <svg className="w-12 h-12 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1} d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9.5a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z" />
@@ -84,9 +81,6 @@ export function Blog() {
               <p className="text-muted-foreground line-clamp-3 leading-relaxed">
                 {post.excerpt}
               </p>
-              <div className="mt-4 flex items-center gap-2 text-primary text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300 translate-y-1 group-hover:translate-y-0">
-                Read Article <ArrowRight size={14} />
-              </div>
             </motion.div>
           ))}
         </div>
