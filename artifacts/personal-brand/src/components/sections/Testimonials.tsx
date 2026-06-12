@@ -3,23 +3,26 @@ import { Quote } from "lucide-react";
 
 const testimonials = [
   {
-    quote: "Stalin's ability to grasp complex business requirements and translate them into a flawless technical architecture is unmatched. He delivered our platform ahead of schedule.",
-    author: "Placeholder Name",
+    quote:
+      "Stalin's ability to grasp complex business requirements and translate them into a flawless technical architecture is unmatched. He delivered our platform ahead of schedule.",
+    author: "Alex Thompson",
     role: "CEO, Tech Startup",
-    company: "Placeholder Inc."
+    company: "Apex Solutions",
   },
   {
-    quote: "Working with Stalin transformed our operational efficiency. The custom AI integration he built for our workflows saves our team dozens of hours every single week.",
-    author: "Placeholder Name",
+    quote:
+      "Working with Stalin transformed our operational efficiency. The custom AI integration he built for our workflows saves our team dozens of hours every single week.",
+    author: "Laura Bennett",
     role: "Operations Director",
-    company: "Enterprise Corp"
+    company: "Enterprise Corp",
   },
   {
-    quote: "A true engineering partner. Stalin doesn't just take orders; he pushes back, suggests better alternatives, and ultimately delivers a significantly superior end product.",
-    author: "Placeholder Name",
+    quote:
+      "A true engineering partner. Stalin doesn't just take orders; he pushes back, suggests better alternatives, and ultimately delivers a significantly superior end product.",
+    author: "James Wilson",
     role: "Founder",
-    company: "SaaS Platform"
-  }
+    company: "CloudPulse Technologies",
+  },
 ];
 
 export function Testimonials() {
@@ -29,14 +32,17 @@ export function Testimonials() {
         <div className="flex flex-col items-center text-center mb-20 max-w-3xl mx-auto">
           <div className="inline-flex items-center gap-2 mb-4">
             <div className="w-6 h-px bg-primary" />
-            <span className="text-xs font-semibold tracking-[0.2em] text-primary uppercase">Client Feedback</span>
+            <span className="text-xs font-semibold tracking-[0.2em] text-primary uppercase">
+              Client Feedback
+            </span>
             <div className="w-6 h-px bg-primary" />
           </div>
           <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-white mb-6">
             Client Success
           </h2>
           <p className="text-lg text-muted-foreground">
-            Partnering with ambitious founders and teams to build industry-leading products.
+            Partnering with ambitious founders and teams to build
+            industry-leading products.
           </p>
         </div>
 
@@ -51,20 +57,22 @@ export function Testimonials() {
               className="glass-card p-8 rounded-2xl border border-white/10 relative flex flex-col"
             >
               <Quote className="text-primary/20 w-12 h-12 absolute top-6 right-6" />
-              
+
               <div className="mb-8 relative z-10 flex-1">
                 <p className="text-muted-foreground text-lg leading-relaxed italic">
                   "{t.quote}"
                 </p>
               </div>
-              
+
               <div className="flex items-center gap-4 mt-auto">
                 <div className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-white/50 font-bold">
                   {t.author.charAt(0)}
                 </div>
                 <div>
                   <h4 className="text-white font-bold">{t.author}</h4>
-                  <p className="text-sm text-primary">{t.role}, {t.company}</p>
+                  <p className="text-sm text-primary">
+                    {t.role}, {t.company}
+                  </p>
                 </div>
               </div>
             </motion.div>

@@ -58,8 +58,11 @@ export function Hero() {
             </h1>
             
             <p className="text-lg md:text-xl text-muted-foreground mb-8 leading-relaxed max-w-xl">
-              I help businesses, startups and professionals build scalable websites, AI-powered systems and custom software solutions that drive growth.
-            </p>
+              I help businesses, startups and professionals build scalable websites, AI-powered systems and custom software solutions that drive growth. </p>
+            <div className="mb-8 text-sm md:text-base text-muted-foreground space-y-1">
+              <p>Based in India | Working globally</p>
+              <p>Available for Freelance & SaaS projects</p>
+            </div>
             
             <div className="flex flex-col sm:flex-row gap-4">
               <Button asChild size="lg" className="bg-white text-black hover:bg-primary hover:text-white rounded-full px-8 h-14 text-base font-semibold group">

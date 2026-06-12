@@ -7,7 +7,7 @@ const posts = [
     title: "Architecting Scalable LLM Applications: A Production Guide",
     excerpt: "Learn how to move beyond basic API calls and build resilient AI systems that handle rate limits, context windows, and hallucination mitigation in production environments.",
     category: "AI Engineering",
-    date: "Oct 24, 2023",
+    date: "Jun 11, 2026",
     readTime: "8 min read"
   },
   {
@@ -28,7 +28,7 @@ const posts = [
 
 export function Blog() {
   return (
-    <section className="py-32 relative">
+    <section id="blog" className="py-32 relative">
       <div className="container mx-auto px-6 md:px-12">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
           <div className="max-w-2xl">
