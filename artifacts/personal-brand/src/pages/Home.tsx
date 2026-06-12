@@ -15,6 +15,7 @@ import { Contact } from "@/components/sections/Contact";
 import { CTABand } from "@/components/sections/CTABand";
 import { LoadingScreen } from "@/components/ui/LoadingScreen";
 import { CursorGlow } from "@/components/ui/CursorGlow";
+import { FloatingButtons } from "@/components/ui/FloatingButtons";
 
 export default function Home() {
   const [loading, setLoading] = useState(true);
@@ -33,6 +34,7 @@ export default function Home() {
       </AnimatePresence>
 
       <CursorGlow />
+      <FloatingButtons />
 
       {!loading && (
         <div className="relative min-h-screen flex flex-col bg-background text-foreground">
