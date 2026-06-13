@@ -101,7 +101,7 @@ export function About() {
                   I bridge the gap between complex business requirements and elegant technical execution. As a senior technology consultant and software engineer, I focus on delivering tangible ROI through code.
                 </p>
                 <p>
-                  My background combining Computer Applications (BCA) and Law provides a unique analytical framework. I don't just write code; I architect systems that align with strict regulatory constraints, business logic, and long-term scalability goals.
+                  My expertise spans software engineering, web technologies, and AI-driven development, enabling me to approach challenges from multiple perspectives. I don't just deliver code; I build strategic digital solutions designed for performance, growth, and impact.
                 </p>
                 <p>
                   Whether it's implementing autonomous AI agents to slash operational costs, or building high-concurrency SaaS platforms from scratch, my approach is rooted in engineering excellence and pragmatic problem-solving.

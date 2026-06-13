@@ -4,21 +4,21 @@ import { Button } from "@/components/ui/button";
 
 const posts = [
   {
-    title: "Architecting Scalable LLM Applications: A Production Guide",
-    excerpt: "Learn how to move beyond basic API calls and build resilient AI systems that handle rate limits, context windows, and hallucination mitigation in production environments.",
-    category: "AI Engineering",
+    title: "AI Didn't Replace My Coding Skills — It Changed How I Use Them",
+    excerpt: "For years, software development meant spending hours searching documentation, debugging errors, and writing every line of code manually. Today, AI has become a core part of my workflow, helping me learn faster, prototype ideas, and solve problems more efficiently. But does that mean developers are becoming less important? My experience suggests the opposite",
+    category: "Artificial Intelligence",
     date: "Jun 11, 2026",
     readTime: "8 min read"
   },
   {
-    title: "Why Modern Startups Are Choosing Supabase Over Firebase",
+    title: "Why Every Business Should Pay Attention to AI",
     excerpt: "An in-depth technical analysis comparing the architecture, pricing, and developer experience of PostgreSQL-backed Supabase versus traditional NoSQL Firebase.",
     category: "Architecture",
     date: "Sep 12, 2023",
     readTime: "6 min read"
   },
   {
-    title: "The Silent Cost of Technical Debt in Early-Stage SaaS",
+    title: "What Every Developer Should Know About AI in 2026",
     excerpt: "How rushing MVP development creates structural problems that stifle growth, and practical strategies to balance speed-to-market with code quality.",
     category: "Software Engineering",
     date: "Aug 05, 2023",

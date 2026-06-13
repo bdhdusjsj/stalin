@@ -3,7 +3,14 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { motion, AnimatePresence } from "framer-motion";
-import { Mail, Linkedin, MessageCircle, Send, CheckCircle2, AlertCircle } from "lucide-react";
+import {
+  Mail,
+  Linkedin,
+  MessageCircle,
+  Send,
+  CheckCircle2,
+  AlertCircle,
+} from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -24,26 +31,27 @@ import {
 } from "@/components/ui/form";
 
 // ─── Replace with your Formspree form ID from https://formspree.io ───────────
-const FORMSPREE_ENDPOINT = "https://formspree.io/f/YOUR_FORM_ID";
+const FORMSPREE_ENDPOINT = "https://formspree.io/f/xojzkpdl";
 // ─────────────────────────────────────────────────────────────────────────────
 
 const projectTypes = [
-  "AI Solutions / Chatbot",
-  "Custom Software Development",
   "Website Development",
-  "SaaS Platform",
-  "Business Automation",
   "Technology Consulting",
+  "Business Automation",
+  "AI Solutions / Chatbot",
+  "SaaS Platform",
+  "Custom Software Development",
   "Other",
 ];
 
 const budgetRanges = [
-  "Under $500",
+  "Under $100",
+  "$100 – $200",
+  "$200 – $500",
   "$500 – $1,000",
-  "$1,000 – $5,000",
-  "$5,000 – $10,000",
-  "$10,000 – $25,000",
-  "$25,000+",
+  "$1,000 – $2,000",
+  "$2,000 – $5,000",
+  "$5,000+",
   "Let's discuss",
 ];
 
@@ -67,7 +75,9 @@ const textareaClass =
 const labelClass = "text-sm font-medium text-white/60";
 
 export function Contact() {
-  const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
+  const [status, setStatus] = useState<
+    "idle" | "loading" | "success" | "error"
+  >("idle");
 
   const form = useForm<FormData>({
     resolver: zodResolver(schema),
@@ -88,7 +98,10 @@ export function Contact() {
     try {
       const res = await fetch(FORMSPREE_ENDPOINT, {
         method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
         body: JSON.stringify(data),
       });
       if (res.ok) {
@@ -112,7 +125,6 @@ export function Contact() {
 
       <div className="container mx-auto px-6 md:px-12 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
-
           {/* Left — Info */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
@@ -122,7 +134,9 @@ export function Contact() {
           >
             <div className="inline-flex items-center gap-2 mb-4">
               <div className="w-6 h-px bg-primary" />
-              <span className="text-xs font-semibold tracking-[0.2em] text-primary uppercase">Get In Touch</span>
+              <span className="text-xs font-semibold tracking-[0.2em] text-primary uppercase">
+                Get In Touch
+              </span>
               <div className="w-6 h-px bg-primary" />
             </div>
             <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-white mb-6">
@@ -130,7 +144,8 @@ export function Contact() {
               <span className="text-gradient">Exceptional.</span>
             </h2>
             <p className="text-lg text-muted-foreground mb-12 max-w-md leading-relaxed">
-              Available for freelance projects, technical consulting, and product builds. First consultation is always free.
+              Available for freelance projects, technical consulting, and
+              product builds. First consultation is always free.
             </p>
 
             <div className="space-y-5">
@@ -140,11 +155,18 @@ export function Contact() {
                 className="flex items-center gap-4 group w-fit"
               >
                 <div className="w-12 h-12 rounded-full glass border border-white/10 flex items-center justify-center group-hover:bg-primary/20 group-hover:border-primary/50 transition-all">
-                  <Mail className="text-white group-hover:text-primary transition-colors" size={20} />
+                  <Mail
+                    className="text-white group-hover:text-primary transition-colors"
+                    size={20}
+                  />
                 </div>
                 <div>
-                  <div className="text-xs text-muted-foreground uppercase tracking-wider mb-0.5">Email</div>
-                  <div className="text-white font-medium group-hover:text-primary transition-colors">stalinsolanki31@gmail.com</div>
+                  <div className="text-xs text-muted-foreground uppercase tracking-wider mb-0.5">
+                    Email
+                  </div>
+                  <div className="text-white font-medium group-hover:text-primary transition-colors">
+                    stalinsolanki31@gmail.com
+                  </div>
                 </div>
               </a>
 
@@ -156,11 +178,18 @@ export function Contact() {
                 className="flex items-center gap-4 group w-fit"
               >
                 <div className="w-12 h-12 rounded-full glass border border-white/10 flex items-center justify-center group-hover:bg-primary/20 group-hover:border-primary/50 transition-all">
-                  <Linkedin className="text-white group-hover:text-primary transition-colors" size={20} />
+                  <Linkedin
+                    className="text-white group-hover:text-primary transition-colors"
+                    size={20}
+                  />
                 </div>
                 <div>
-                  <div className="text-xs text-muted-foreground uppercase tracking-wider mb-0.5">LinkedIn</div>
-                  <div className="text-white font-medium group-hover:text-primary transition-colors">Connect on LinkedIn</div>
+                  <div className="text-xs text-muted-foreground uppercase tracking-wider mb-0.5">
+                    LinkedIn
+                  </div>
+                  <div className="text-white font-medium group-hover:text-primary transition-colors">
+                    Connect on LinkedIn
+                  </div>
                 </div>
               </a>
 
@@ -172,11 +201,18 @@ export function Contact() {
                 className="flex items-center gap-4 group w-fit"
               >
                 <div className="w-12 h-12 rounded-full glass border border-white/10 flex items-center justify-center group-hover:bg-primary/20 group-hover:border-primary/50 transition-all">
-                  <MessageCircle className="text-white group-hover:text-primary transition-colors" size={20} />
+                  <MessageCircle
+                    className="text-white group-hover:text-primary transition-colors"
+                    size={20}
+                  />
                 </div>
                 <div>
-                  <div className="text-xs text-muted-foreground uppercase tracking-wider mb-0.5">WhatsApp</div>
-                  <div className="text-white font-medium group-hover:text-primary transition-colors">+91 91731 40760</div>
+                  <div className="text-xs text-muted-foreground uppercase tracking-wider mb-0.5">
+                    WhatsApp
+                  </div>
+                  <div className="text-white font-medium group-hover:text-primary transition-colors">
+                    +91 91731 40760
+                  </div>
                 </div>
               </a>
             </div>
@@ -190,8 +226,12 @@ export function Contact() {
             transition={{ duration: 0.6, delay: 0.15 }}
           >
             <div className="glass-card p-8 md:p-10 rounded-2xl border border-white/10">
-              <h3 className="text-2xl font-bold text-white mb-1">Send an Inquiry</h3>
-              <p className="text-sm text-muted-foreground mb-8">I respond within 24 hours.</p>
+              <h3 className="text-2xl font-bold text-white mb-1">
+                Send an Inquiry
+              </h3>
+              <p className="text-sm text-muted-foreground mb-8">
+                I respond within 24 hours.
+              </p>
 
               <AnimatePresence mode="wait">
                 {status === "success" ? (
@@ -206,9 +246,12 @@ export function Contact() {
                       <CheckCircle2 className="w-10 h-10 text-primary" />
                     </div>
                     <div>
-                      <h4 className="text-xl font-bold text-white mb-2">Message Received</h4>
+                      <h4 className="text-xl font-bold text-white mb-2">
+                        Message Received
+                      </h4>
                       <p className="text-muted-foreground max-w-xs">
-                        Thank you for reaching out. I'll review your inquiry and get back to you within 24 hours.
+                        Thank you for reaching out. I'll review your inquiry and
+                        get back to you within 24 hours.
                       </p>
                     </div>
                     <Button
@@ -220,10 +263,18 @@ export function Contact() {
                     </Button>
                   </motion.div>
                 ) : (
-                  <motion.div key="form" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
+                  <motion.div
+                    key="form"
+                    initial={{ opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    exit={{ opacity: 0 }}
+                  >
                     <Form {...form}>
-                      <form onSubmit={form.handleSubmit(onSubmit)} className="flex flex-col gap-5" noValidate>
-
+                      <form
+                        onSubmit={form.handleSubmit(onSubmit)}
+                        className="flex flex-col gap-5"
+                        noValidate
+                      >
                         {/* Honeypot — hidden from humans, catches bots */}
                         <input
                           type="text"
@@ -240,9 +291,16 @@ export function Contact() {
                             name="name"
                             render={({ field }) => (
                               <FormItem>
-                                <FormLabel className={labelClass}>Full Name *</FormLabel>
+                                <FormLabel className={labelClass}>
+                                  Full Name *
+                                </FormLabel>
                                 <FormControl>
-                                  <Input placeholder="John Smith" className={inputClass} {...field} data-testid="input-name" />
+                                  <Input
+                                    placeholder="John Smith"
+                                    className={inputClass}
+                                    {...field}
+                                    data-testid="input-name"
+                                  />
                                 </FormControl>
                                 <FormMessage className="text-red-400 text-xs" />
                               </FormItem>
@@ -253,9 +311,17 @@ export function Contact() {
                             name="email"
                             render={({ field }) => (
                               <FormItem>
-                                <FormLabel className={labelClass}>Email Address *</FormLabel>
+                                <FormLabel className={labelClass}>
+                                  Email Address *
+                                </FormLabel>
                                 <FormControl>
-                                  <Input type="email" placeholder="john@company.com" className={inputClass} {...field} data-testid="input-email" />
+                                  <Input
+                                    type="email"
+                                    placeholder="john@company.com"
+                                    className={inputClass}
+                                    {...field}
+                                    data-testid="input-email"
+                                  />
                                 </FormControl>
                                 <FormMessage className="text-red-400 text-xs" />
                               </FormItem>
@@ -269,9 +335,17 @@ export function Contact() {
                             name="phone"
                             render={({ field }) => (
                               <FormItem>
-                                <FormLabel className={labelClass}>Phone Number *</FormLabel>
+                                <FormLabel className={labelClass}>
+                                  Phone Number *
+                                </FormLabel>
                                 <FormControl>
-                                  <Input type="tel" placeholder="+1 234 567 8900" className={inputClass} {...field} data-testid="input-phone" />
+                                  <Input
+                                    type="tel"
+                                    placeholder="+1 234 567 8900"
+                                    className={inputClass}
+                                    {...field}
+                                    data-testid="input-phone"
+                                  />
                                 </FormControl>
                                 <FormMessage className="text-red-400 text-xs" />
                               </FormItem>
@@ -282,9 +356,19 @@ export function Contact() {
                             name="company"
                             render={({ field }) => (
                               <FormItem>
-                                <FormLabel className={labelClass}>Company <span className="text-white/30">(optional)</span></FormLabel>
+                                <FormLabel className={labelClass}>
+                                  Company{" "}
+                                  <span className="text-white/30">
+                                    (optional)
+                                  </span>
+                                </FormLabel>
                                 <FormControl>
-                                  <Input placeholder="Acme Corp" className={inputClass} {...field} data-testid="input-company" />
+                                  <Input
+                                    placeholder="Acme Corp"
+                                    className={inputClass}
+                                    {...field}
+                                    data-testid="input-company"
+                                  />
                                 </FormControl>
                                 <FormMessage className="text-red-400 text-xs" />
                               </FormItem>
@@ -298,16 +382,28 @@ export function Contact() {
                             name="projectType"
                             render={({ field }) => (
                               <FormItem>
-                                <FormLabel className={labelClass}>Project Type *</FormLabel>
-                                <Select onValueChange={field.onChange} value={field.value}>
+                                <FormLabel className={labelClass}>
+                                  Project Type *
+                                </FormLabel>
+                                <Select
+                                  onValueChange={field.onChange}
+                                  value={field.value}
+                                >
                                   <FormControl>
-                                    <SelectTrigger className={`${inputClass} w-full`} data-testid="select-project-type">
+                                    <SelectTrigger
+                                      className={`${inputClass} w-full`}
+                                      data-testid="select-project-type"
+                                    >
                                       <SelectValue placeholder="Select type" />
                                     </SelectTrigger>
                                   </FormControl>
                                   <SelectContent className="bg-background border-white/10">
                                     {projectTypes.map((t) => (
-                                      <SelectItem key={t} value={t} className="text-white focus:bg-primary/20 focus:text-white">
+                                      <SelectItem
+                                        key={t}
+                                        value={t}
+                                        className="text-white focus:bg-primary/20 focus:text-white"
+                                      >
                                         {t}
                                       </SelectItem>
                                     ))}
@@ -322,16 +418,28 @@ export function Contact() {
                             name="budget"
                             render={({ field }) => (
                               <FormItem>
-                                <FormLabel className={labelClass}>Budget Range *</FormLabel>
-                                <Select onValueChange={field.onChange} value={field.value}>
+                                <FormLabel className={labelClass}>
+                                  Budget Range *
+                                </FormLabel>
+                                <Select
+                                  onValueChange={field.onChange}
+                                  value={field.value}
+                                >
                                   <FormControl>
-                                    <SelectTrigger className={`${inputClass} w-full`} data-testid="select-budget">
+                                    <SelectTrigger
+                                      className={`${inputClass} w-full`}
+                                      data-testid="select-budget"
+                                    >
                                       <SelectValue placeholder="Select range" />
                                     </SelectTrigger>
                                   </FormControl>
                                   <SelectContent className="bg-background border-white/10">
                                     {budgetRanges.map((b) => (
-                                      <SelectItem key={b} value={b} className="text-white focus:bg-primary/20 focus:text-white">
+                                      <SelectItem
+                                        key={b}
+                                        value={b}
+                                        className="text-white focus:bg-primary/20 focus:text-white"
+                                      >
                                         {b}
                                       </SelectItem>
                                     ))}
@@ -348,7 +456,9 @@ export function Contact() {
                           name="message"
                           render={({ field }) => (
                             <FormItem>
-                              <FormLabel className={labelClass}>Project Details *</FormLabel>
+                              <FormLabel className={labelClass}>
+                                Project Details *
+                              </FormLabel>
                               <FormControl>
                                 <Textarea
                                   placeholder="Describe your project, goals, timeline, and any specific requirements..."
@@ -365,7 +475,8 @@ export function Contact() {
                         {status === "error" && (
                           <div className="flex items-center gap-3 px-4 py-3 rounded-xl bg-red-500/10 border border-red-500/20 text-red-400 text-sm">
                             <AlertCircle className="w-4 h-4 flex-shrink-0" />
-                            Something went wrong. Please try again or email me directly.
+                            Something went wrong. Please try again or email me
+                            directly.
                           </div>
                         )}
 
@@ -389,7 +500,8 @@ export function Contact() {
                         </Button>
 
                         <p className="text-center text-xs text-muted-foreground">
-                          Protected by spam filtering. Your data is never shared.
+                          Protected by spam filtering. Your data is never
+                          shared.
                         </p>
                       </form>
                     </Form>

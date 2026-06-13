@@ -4,7 +4,7 @@ import { Calendar, X } from "lucide-react";
 import { SiWhatsapp } from "react-icons/si";
 
 // ─── Replace with your Calendly link ──────────────────────────────────────────
-const CALENDLY_URL = "https://calendly.com/stalinsolanki";
+const CALENDLY_URL = "https://calendly.com/stalinsolanki31/30min";
 // ─────────────────────────────────────────────────────────────────────────────
 
 const WHATSAPP_URL =

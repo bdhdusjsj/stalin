@@ -134,7 +134,7 @@ export function Hero() {
                 transition={{ duration: 3.5, repeat: Infinity, delay: 1.5 }}
                 className="absolute right-0 -top-8 glass-card px-4 py-3 rounded-xl flex items-center gap-3 border-white/10 z-20"
               >
-                <AnimatedCounter value={20} text={<>Happy<br/>Clients</>} delay={1.2} />
+                <AnimatedCounter value={30} text={<>Happy<br/>Clients</>} delay={1.2} />
               </motion.div>
             </div>
           </motion.div>
